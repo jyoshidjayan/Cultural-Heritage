@@ -7,6 +7,7 @@ import { MapPin } from 'lucide-react';
 
 const MAPBOX_TOKEN = 'key'
 
+
 export const IndiaMap = () => {
   const mapContainer = useRef<HTMLDivElement>(null);
   const map = useRef<mapboxgl.Map | null>(null);
