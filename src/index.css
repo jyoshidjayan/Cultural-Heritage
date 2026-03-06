@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Indian Heritage Design System - Inspired by architectural marvels 
+All colors MUST be HSL following traditional Indian palace aesthetics.
+*/
+
+@layer base {
+  :root {
+    /* Base heritage palette */
+    --background: 35 20% 98%;
+    --foreground: 25 15% 15%;
+
+    /* Card and surface colors */
+    --card: 35 25% 96%;
+    --card-foreground: 25 15% 15%;
+
+    --popover: 35 25% 96%;
+    --popover-foreground: 25 15% 15%;
+
+    /* Heritage gold - inspired by Mughal architecture */
+    --primary: 45 85% 45%;
+    --primary-foreground: 35 20% 98%;
+    --primary-glow: 45 90% 65%;
+
+    /* Sandstone secondary - Red Fort inspiration */
+    --secondary: 15 35% 85%;
+    --secondary-foreground: 25 15% 15%;
+
+    /* Muted tones - aged marble */
+    --muted: 35 15% 92%;
+    --muted-foreground: 25 10% 45%;
+
+    /* Royal blue accent - inspired by blue pottery */
+    --accent: 210 85% 55%;
+    --accent-foreground: 210 20% 98%;
+
+    /* Heritage red - from traditional textiles */
+    --heritage-red: 5 70% 50%;
+    --heritage-red-foreground: 5 15% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 35 20% 88%;
+    --input: 35 20% 88%;
+    --ring: 45 85% 45%;
+
+    --radius: 0.75rem;
+
+    /* Heritage gradients */
+    --gradient-heritage: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-royal: linear-gradient(135deg, hsl(var(--accent)), hsl(210 90% 65%));
+    --gradient-sunset: linear-gradient(135deg, hsl(var(--heritage-red)), hsl(45 85% 55%));
+    --gradient-marble: linear-gradient(180deg, hsl(var(--background)), hsl(var(--muted)));
+
+    /* Elegant shadows */
+    --shadow-heritage: 0 8px 32px -8px hsl(var(--primary) / 0.2);
+    --shadow-royal: 0 8px 32px -8px hsl(var(--accent) / 0.2);
+    --shadow-soft: 0 4px 16px -4px hsl(25 15% 15% / 0.1);
+
+    /* Smooth transitions */
+    --transition-heritage: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark mode - midnight palace theme */
+    --background: 25 15% 8%;
+    --foreground: 35 20% 95%;
+
+    --card: 25 20% 10%;
+    --card-foreground: 35 20% 95%;
+
+    --popover: 25 20% 10%;
+    --popover-foreground: 35 20% 95%;
+
+    /* Gold remains vibrant in dark */
+    --primary: 45 85% 55%;
+    --primary-foreground: 25 15% 8%;
+    --primary-glow: 45 90% 70%;
+
+    /* Darker sandstone */
+    --secondary: 25 25% 15%;
+    --secondary-foreground: 35 20% 95%;
+
+    /* Dark muted tones */
+    --muted: 25 15% 12%;
+    --muted-foreground: 35 10% 65%;
+
+    /* Royal blue darker */
+    --accent: 210 80% 45%;
+    --accent-foreground: 210 20% 98%;
+
+    /* Heritage red darker */
+    --heritage-red: 5 65% 45%;
+    --heritage-red-foreground: 5 15% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 25 20% 18%;
+    --input: 25 20% 18%;
+    --ring: 45 85% 55%;
+
+    /* Dark gradients */
+    --gradient-heritage: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-royal: linear-gradient(135deg, hsl(var(--accent)), hsl(210 85% 55%));
+    --gradient-sunset: linear-gradient(135deg, hsl(var(--heritage-red)), hsl(45 85% 50%));
+    --gradient-marble: linear-gradient(180deg, hsl(var(--background)), hsl(var(--muted)));
+
+    /* Enhanced shadows for dark mode */
+    --shadow-heritage: 0 8px 32px -8px hsl(var(--primary) / 0.3);
+    --shadow-royal: 0 8px 32px -8px hsl(var(--accent) / 0.3);
+    --shadow-soft: 0 4px 16px -4px hsl(0 0% 0% / 0.4);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
